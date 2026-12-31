@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jackwavys playlist</title>
+<style>
+:root, [data-theme="midnight"] {
+  color-scheme: dark;
+  --bg: #0b0b12;
+  --bg-glow-1: rgba(41, 32, 74, 0.95);
+  --bg-glow-2: rgba(124, 92, 231, 0.14);
+  --panel: rgba(21, 21, 33, 0.92);
+  --panel2: #202033;
+  --bar-bg: rgba(17, 17, 27, 0.92);
+  --text: #f5f3ff;
+  --muted: #9a9ab0;
+  --accent: #a78bfa;
+  --accent2: #7c5ce7;
+  --accent-ink: #151020;
+  --accent-soft: rgba(167, 139, 250, 0.14);
+  --accent-border: rgba(167, 139, 250, 0.48);
+  --line: #2c2c40;
+  --now-a: #282044;
+  --now-b: #17172b;
+  --now-border: #3c315c;
+  --disc-core: #171522;
+  --disc-ring: #26213b;
+}
+
+[data-theme="space"] {
+  --bg: #04060f;
+  --bg-glow-1: rgba(56, 189, 248, 0.22);
+  --bg-glow-2: rgba(129, 140, 248, 0.22);
+  --panel: rgba(9, 14, 30, 0.92);
+  --panel2: #121b38;
+  --bar-bg: rgba(5, 9, 20, 0.92);
+  --text: #f0f9ff;
+  --muted: #8ea4c8;
+  --accent: #38bdf8;
+  --accent2: #818cf8;
+  --accent-ink: #04101f;
+  --accent-soft: rgba(56, 189, 248, 0.15);
+  --accent-border: rgba(56, 189, 248, 0.52);
+  --line: #1e2d52;
+  --now-a: #0f1c3f;
+  --now-b: #080d1f;
+  --now-border: #254073;
+  --disc-core: #060a17;
+  --disc-ring: #122042;
+}
+
+[data-theme="retro"] {
+  --bg: #12061e;
+  --bg-glow-1: rgba(255, 94, 196, 0.28);
+  --bg-glow-2: rgba(0, 245, 212, 0.20);
+  --panel: rgba(28, 11, 46, 0.92);
+  --panel2: #2e134d;
+  --bar-bg: rgba(18, 7, 31, 0.92);
+  --text: #fff0fb;
+  --muted: #c69ad8;
+  --accent: #ff5ec4;
+  --accent2: #00f5d4;
+  --accent-ink: #1e0518;
+  --accent-soft: rgba(255, 94, 196, 0.16);
+  --accent-border: rgba(0, 245, 212, 0.55);
+  --line: #4d2175;
+  --now-a: #3b135c;
+  --now-b: #16092b;
+  --now-border: #7a2c9e;
+  --disc-core: #170826;
+  --disc-ring: #381252;
+}
+
+[data-theme="fire"] {
+  --bg: #120906;
+  --bg-glow-1: rgba(255, 107, 43, 0.30);
+  --bg-glow-2: rgba(220, 38, 38, 0.20);
+  --panel: rgba(29, 15, 10, 0.92);
+  --panel2: #331910;
+  --bar-bg: rgba(20, 9, 6, 0.93);
+  --text: #fff5ed;
+  --muted: #c99a85;
+  --accent: #ff6b2b;
+  --accent2: #fbbf24;
+  --accent-ink: #1c0802;
+  --accent-soft: rgba(255, 107, 43, 0.16);
+  --accent-border: rgba(255, 107, 43, 0.55);
+  --line: #4f2617;
+  --now-a: #451c0d;
+  --now-b: #1b0c07;
+  --now-border: #752f16;
+  --disc-core: #1a0b06;
+  --disc-ring: #3b180c;
+}
+
+[data-theme="ocean"] {
+  --bg: #041117;
+  --bg-glow-1: rgba(34, 211, 238, 0.24);
+  --bg-glow-2: rgba(14, 116, 144, 0.28);
+  --panel: rgba(7, 25, 34, 0.92);
+  --panel2: #0d3242;
+  --bar-bg: rgba(4, 17, 24, 0.93);
+  --text: #ecfeff;
+  --muted: #7eb8c7;
+  --accent: #22d3ee;
+  --accent2: #0284c7;
+  --accent-ink: #031921;
+  --accent-soft: rgba(34, 211, 238, 0.15);
+  --accent-border: rgba(34, 211, 238, 0.50);
+  --line: #164859;
+  --now-a: #0c3d4f;
+  --now-b: #061b24;
+  --now-border: #1b657a;
+  --disc-core: #04161e;
+  --disc-ring: #0d3545;
+}
+
+[data-theme="forest"] {
+  --bg: #06120c;
+  --bg-glow-1: rgba(52, 211, 153, 0.22);
+  --bg-glow-2: rgba(16, 185, 129, 0.16);
+  --panel: rgba(10, 26, 19, 0.92);
+  --panel2: #123324;
+  --bar-bg: rgba(6, 18, 13, 0.93);
+  --text: #ecfdf5;
+  --muted: #84b89f;
+  --accent: #34d399;
+  --accent2: #059669;
+  --accent-ink: #041a11;
+  --accent-soft: rgba(52, 211, 153, 0.15);
+  --accent-border: rgba(52, 211, 153, 0.50);
+  --line: #1c4a35;
+  --now-a: #133b2a;
+  --now-b: #081c13;
+  --now-border: #236145;
+  --disc-core: #06170f;
+  --disc-ring: #123625;
+}
+
+[data-theme="cyberpunk"] {
+  --bg: #0a0a0c;
+  --bg-glow-1: rgba(250, 204, 21, 0.22);
+  --bg-glow-2: rgba(236, 72, 153, 0.22);
+  --panel: rgba(18, 18, 22, 0.94);
+  --panel2: #24242c;
+  --bar-bg: rgba(10, 10, 13, 0.94);
+  --text: #fefce8;
+  --muted: #b5b09a;
+  --accent: #facc15;
+  --accent2: #ec4899;
+  --accent-ink: #171403;
+  --accent-soft: rgba(250, 204, 21, 0.15);
+  --accent-border: rgba(250, 204, 21, 0.55);
+  --line: #3b3728;
+  --now-a: #292412;
+  --now-b: #16111a;
+  --now-border: #7a681c;
+  --disc-core: #0e0e11;
+  --disc-ring: #292718;
+}
+
+[data-theme="sunset"] {
+  --bg: #170a14;
+  --bg-glow-1: rgba(251, 146, 60, 0.28);
+  --bg-glow-2: rgba(244, 63, 94, 0.24);
+  --panel: rgba(34, 15, 29, 0.92);
+  --panel2: #3d1c33;
+  --bar-bg: rgba(23, 10, 20, 0.93);
+  --text: #fff7ed;
+  --muted: #cca0b3;
+  --accent: #fb923c;
+  --accent2: #f43f5e;
+  --accent-ink: #240c03;
+  --accent-soft: rgba(251, 146, 60, 0.16);
+  --accent-border: rgba(251, 146, 60, 0.52);
+  --line: #592845;
+  --now-a: #4d2036;
+  --now-b: #1f0e1c;
+  --now-border: #823654;
+  --disc-core: #1b0c16;
+  --disc-ring: #421c30;
+}
+
+[data-theme="jackwavy"] {
+  --bg: #050102;
+  --bg-glow-1: rgba(255, 23, 56, 0.34);
+  --bg-glow-2: rgba(153, 0, 24, 0.28);
+  --panel: rgba(13, 3, 5, 0.94);
+  --panel2: #1c0508;
+  --bar-bg: rgba(8, 2, 3, 0.95);
+  --text: #fff0f2;
+  --muted: #b87a84;
+  --accent: #ff1738;
+  --accent2: #ff4d6d;
+  --accent-ink: #120003;
+  --accent-soft: rgba(255, 23, 56, 0.16);
+  --accent-border: rgba(255, 23, 56, 0.65);
+  --line: #470d16;
+  --now-a: #29040a;
+  --now-b: #080102;
+  --now-border: #ff173880;
+  --disc-core: #0a0102;
+  --disc-ring: #29050a;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 18% 0%, var(--bg-glow-1) 0%, transparent 45%),
+    radial-gradient(ellipse at 88% 12%, var(--bg-glow-2) 0%, transparent 42%),
+    var(--bg);
+  color: var(--text);
+  font: 15px/1.45 system-ui, -apple-system, Segoe UI, sans-serif;
+  min-height: 100vh;
+  transition: background-color 0.35s ease, color 0.25s ease;
+}
+
+/* Subtle starfield overlay when Space theme is active */
+[data-theme="space"] body {
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 24%, rgba(255,255,255,.55), transparent),
+    radial-gradient(1px 1px at 28% 14%, rgba(186,230,253,.65), transparent),
+    radial-gradient(1.5px 1.5px at 46% 32%, rgba(255,255,255,.4), transparent),
+    radial-gradient(1px 1px at 68% 18%, rgba(255,255,255,.6), transparent),
+    radial-gradient(2px 2px at 84% 28%, rgba(125,211,252,.5), transparent),
+    radial-gradient(1px 1px at 92% 62%, rgba(255,255,255,.45), transparent),
+    radial-gradient(1.5px 1.5px at 18% 76%, rgba(255,255,255,.35), transparent),
+    radial-gradient(ellipse at 18% 0%, var(--bg-glow-1) 0%, transparent 45%),
+    radial-gradient(ellipse at 88% 12%, var(--bg-glow-2) 0%, transparent 42%);
+}
+
+/* Neon Alley glow styling for Jackwavy theme */
+[data-theme="jackwavy"] body {
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 23, 56, 0.28) 0%, transparent 48%),
+    radial-gradient(ellipse at 50% 100%, rgba(255, 0, 43, 0.22) 0%, transparent 42%),
+    linear-gradient(180deg, rgba(255, 23, 56, 0.04) 0%, transparent 30%, rgba(255, 23, 56, 0.06) 100%);
+}
+[data-theme="jackwavy"] .brand span,
+[data-theme="jackwavy"] .track-title {
+  text-shadow: 0 0 12px rgba(255, 23, 56, 0.72), 0 0 28px rgba(255, 23, 56, 0.35);
+}
+[data-theme="jackwavy"] .card,
+[data-theme="jackwavy"] .modal {
+  box-shadow: 0 0 0 1px rgba(255, 23, 56, 0.22), 0 18px 55px rgba(0, 0, 0, 0.85), 0 0 32px rgba(255, 23, 56, 0.12);
+}
+[data-theme="jackwavy"] .now {
+  box-shadow: inset 0 0 28px rgba(255, 23, 56, 0.16), 0 0 24px rgba(255, 23, 56, 0.18);
+}
+[data-theme="jackwavy"] .disc {
+  box-shadow: 0 0 26px rgba(255, 23, 56, 0.5), 0 12px 35px #0009;
+}
+[data-theme="jackwavy"] button:not(.secondary):not(.iconbtn):not(.restart-toggle):not(.theme-card),
+[data-theme="jackwavy"] .upload-label:not(.secondary) {
+  box-shadow: 0 0 16px rgba(255, 23, 56, 0.45);
+}
+[data-theme="jackwavy"] .bar {
+  box-shadow: 0 -4px 28px rgba(255, 23, 56, 0.22);
+}
+
+.app { max-width: 1040px; margin: auto; padding: 34px 22px 140px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 26px; flex-wrap: wrap; }
+.top-actions { display: flex; align-items: center; gap: 10px; }
+.brand { font-size: 22px; font-weight: 800; letter-spacing: .04em; }
+.brand span { color: var(--accent); transition: color .25s ease; }
+.sub { color: var(--muted); font-size: 13px; margin-top: 3px; }
+
+button, .upload-label {
+  border: 0;
+  border-radius: 12px;
+  padding: 11px 16px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 750;
+  cursor: pointer;
+  transition: .18s ease;
+  font-family: inherit;
+}
+button:hover, .upload-label:hover { filter: brightness(1.1); transform: translateY(-1px); }
+button:disabled { opacity: .35; cursor: not-allowed; transform: none; }
+.secondary { background: var(--panel2); color: var(--text); border: 1px solid var(--line); }
+.small { padding: 8px 11px; font-size: 13px; }
+
+.layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 18px 55px #0004;
+  transition: background .3s ease, border-color .3s ease;
+}
+
+.now {
+  min-height: 290px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(145deg, var(--now-a), var(--now-b) 65%);
+  border: 1px solid var(--now-border);
+  border-radius: 16px;
+  padding: 24px;
+  transition: background .35s ease, border-color .3s ease;
+}
+
+.disc {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, var(--disc-core) 0 12%, var(--accent) 13% 17%, var(--disc-ring) 18% 45%, var(--accent2) 46% 49%, var(--disc-core) 50%);
+  box-shadow: 0 12px 35px #0007;
+  margin-bottom: 20px;
+  transition: background .3s ease;
+}
+.disc:after { content: ""; width: 13px; height: 13px; border-radius: 50%; background: var(--text); }
+@keyframes spin { to { transform: rotate(360deg); } }
+.disc.spinning { animation: spin 6s linear infinite; }
+
+.track-title { font-size: 21px; font-weight: 800; max-width: 100%; overflow-wrap: anywhere; }
+.track-meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.status-pill {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--now-border);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.section-title { font-size: 17px; font-weight: 800; margin: 0 0 15px; }
+.controls { display: flex; align-items: center; justify-content: center; gap: 20px; margin: 20px 0 14px; }
+.iconbtn { background: transparent; color: var(--text); padding: 8px; font-size: 22px; }
+.play { width: 54px; height: 54px; border-radius: 50%; font-size: 20px; }
+.active { color: var(--accent) !important; background: var(--accent-soft) !important; }
+
+.progress-row { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; }
+.progress-row input { flex: 1; accent-color: var(--accent); }
+input[type=range] { cursor: pointer; }
+.player-footer-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+.volume { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: 13px; }
+.volume input { width: 100px; accent-color: var(--accent); }
+
+/* Mode Segmented Control & Auto-restart Pill */
+.mode-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.segmented { display: inline-flex; background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 3px; gap: 3px; }
+.segmented button { background: transparent; color: var(--muted); padding: 7px 12px; font-size: 12px; border-radius: 9px; font-weight: 700; }
+.segmented button:hover { color: var(--text); transform: none; filter: none; }
+.segmented button.active { background: var(--accent) !important; color: var(--accent-ink) !important; }
+
+.restart-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .15s;
+}
+.restart-toggle:hover { color: var(--text); transform: none; filter: none; }
+.restart-toggle .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); transition: .15s; }
+.restart-toggle.on { background: var(--accent-soft); border-color: var(--accent); color: var(--text); }
+.restart-toggle.on .dot { background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+
+.library-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.count { font-size: 12px; color: var(--muted); }
+.drop {
+  display: flex;
+  min-height: 110px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px dashed var(--accent-border);
+  border-radius: 15px;
+  padding: 16px;
+  text-align: center;
+  color: var(--muted);
+  margin: 12px 0 14px;
+  background: var(--accent-soft);
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  transition: .2s;
+}
+.drop.drag { filter: brightness(1.25); border-color: var(--accent); }
+.drop strong { display: block; color: var(--text); margin: 0; line-height: 1.35; }
+.drop input { display: none; }
+
+.actions { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.list { display: flex; flex-direction: column; gap: 7px; max-height: 390px; overflow: auto; padding-right: 2px; }
+.song {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.035);
+  border: 1px solid transparent;
+  cursor: grab;
+  transition: background .15s, border-color .15s, opacity .15s;
+}
+.song:active { cursor: grabbing; }
+.song.current { background: var(--accent-soft); border-color: var(--accent-border); }
+.song.played { opacity: .62; }
+.song.played .songname::after { content: " · Played"; font-size: 11px; color: var(--muted); font-weight: 500; }
+.song.dragging { opacity: .45; }
+.song.drag-over { border-color: var(--accent); background: var(--accent-soft); }
+.drag-handle { color: var(--muted); font-size: 14px; user-select: none; padding: 0 2px; cursor: grab; opacity: .7; }
+.songnum { color: var(--muted); width: 20px; text-align: center; font-size: 12px; flex-shrink: 0; font-weight: 700; }
+.songinfo { min-width: 0; flex: 1; }
+.songname { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 650; font-size: 13px; }
+.songsize { font-size: 11px; color: var(--muted); }
+.song-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+.song button { padding: 5px 8px; font-size: 11px; border-radius: 8px; }
+.song button.order-btn { padding: 5px 6px; font-size: 10px; line-height: 1; }
+.empty { text-align: center; padding: 28px 8px; color: var(--muted); font-size: 13px; }
+.footer { color: var(--muted); font-size: 12px; margin-top: 17px; }
+
+/* Rules Section */
+.rules-section { margin-top: 22px; }
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 4px;
+}
+.rule-item {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.rule-heading {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--text);
+  margin: 0 0 5px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.rule-text {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Jays Playlists Section & Subpage */
+.jays-cta {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+  border-color: var(--accent-border);
+  background: linear-gradient(135deg, var(--accent-soft), var(--panel));
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.jays-cta:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 20px 55px #0006, 0 0 24px var(--accent-soft);
+}
+.jays-cta-title { font-size: 18px; font-weight: 800; margin: 0 0 4px; color: var(--text); }
+.jays-cta-sub { font-size: 13px; color: var(--muted); margin: 0; }
+.jays-page { display: none; }
+.jays-page.active { display: block; }
+.main-view.hidden { display: none; }
+.jays-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.jays-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.jays-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 14px 40px #0004;
+}
+.jays-card-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  margin-bottom: 10px;
+}
+.jays-card-title { font-size: 17px; font-weight: 800; margin: 0 0 6px; }
+.jays-card-desc { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.5; }
+.jays-card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.jays-card-actions a {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 750;
+  font-size: 13px;
+  transition: .18s ease;
+}
+.jays-card-actions a:hover { filter: brightness(1.1); transform: translateY(-1px); }
+
+.bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--bar-bg);
+  backdrop-filter: blur(16px);
+  border-top: 1px solid var(--line);
+  padding: 13px max(22px, calc((100vw - 996px)/2));
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: background .3s ease, border-color .3s ease;
+}
+.barinfo { min-width: 0; flex: 1; }
+.barname { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.barartist { font-size: 12px; color: var(--muted); }
+.barcontrols { display: flex; align-items: center; gap: 9px; }
+.bar button { padding: 8px 12px; }
+
+/* Settings Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.68);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 100;
+}
+.modal-backdrop.open { display: flex; }
+.modal {
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow: auto;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: 0 24px 70px rgba(0,0,0,0.6);
+  animation: modalIn .2s ease;
+}
+@keyframes modalIn { from { opacity: 0; transform: scale(.96) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+.modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.modal-title { font-size: 19px; font-weight: 800; margin: 0; }
+.modal-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.modal-section { margin-bottom: 20px; }
+.modal-label { font-size: 12px; font-weight: 750; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 10px; }
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.theme-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--panel2);
+  border: 1.5px solid var(--line);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: .18s ease;
+}
+.theme-card:hover { border-color: var(--accent-border); transform: translateY(-1px); filter: none; }
+.theme-card.active {
+  border-color: var(--accent) !important;
+  background: var(--accent-soft) !important;
+  color: var(--text) !important;
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.theme-swatch {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,0.18);
+  position: relative;
+  overflow: hidden;
+}
+.theme-swatch::after {
+  content: "";
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--swatch-accent);
+  box-shadow: 0 0 6px var(--swatch-accent);
+}
+.theme-name { font-size: 13px; font-weight: 750; }
+.theme-desc { font-size: 11px; color: var(--muted); margin-top: 1px; }
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 13px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  margin-bottom: 8px;
+}
+.setting-row-title { font-size: 13px; font-weight: 700; }
+.setting-row-desc { font-size: 11px; color: var(--muted); margin-top: 1px; }
+.modal-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+.text-input {
+  width: 100%;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+.text-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; }
+  .rules-grid { grid-template-columns: 1fr; }
+  .jays-grid { grid-template-columns: 1fr; }
+  .jays-cta { flex-direction: column; align-items: flex-start; }
+  .app { padding: 22px 14px 145px; }
+  .top { align-items: flex-start; }
+  .top .upload-label, .top button { font-size: 12px; padding: 9px 12px; }
+  .card { padding: 16px; }
+  .bar { padding: 11px 14px; }
+  .barcontrols { gap: 3px; }
+  .barcontrols .secondary { display: none; }
+  .theme-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div>
+      <div class="brand">JACKWAVYS <span>PLAYLIST</span></div>
+      <div class="sub">Your personal music shuffle player</div>
+    </div>
+    <div class="top-actions">
+      <button type="button" class="secondary" id="authBtn" aria-haspopup="dialog" aria-controls="authModal">👤 Log in</button>
+      <button type="button" class="secondary" id="savedPlaylistsBtn" aria-haspopup="dialog" aria-controls="savedModal">📚 Saved playlists</button>
+      <button type="button" class="secondary" id="settingsBtn" aria-haspopup="dialog" aria-controls="settingsModal">⚙️ Settings</button>
+      <label class="upload-label" for="files">＋ Import music</label>
+    </div>
+  </header>
+
+  <input id="files" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac" multiple hidden>
+  <div class="main-view" id="mainView">
+  <main class="layout">
+    <section class="card">
+      <h2 class="section-title">Now playing</h2>
+      <div class="now">
+        <div class="disc" id="disc"></div>
+        <div class="track-title" id="nowTitle">Nothing playing yet</div>
+        <div class="track-meta" id="nowMeta">Import some audio files to begin</div>
+        <div class="status-pill" id="statusPill">In Order · Auto-restart Off</div>
+      </div>
+      <div class="controls">
+        <button class="iconbtn" id="shuffleBtn" title="Shuffle playlist order (In Order tab only)" aria-label="Shuffle">🔀</button>
+        <button class="iconbtn" id="prevBtn" title="Previous" aria-label="Previous">⏮</button>
+        <button class="play" id="playBtn" title="Play" aria-label="Play">▶</button>
+        <button class="iconbtn" id="nextBtn" title="Next" aria-label="Next">⏭</button>
+        <button class="iconbtn" id="repeatBtn" title="Toggle Auto-restart" aria-label="Auto-restart">🔁</button>
+      </div>
+      <div class="progress-row">
+        <span id="elapsed">0:00</span>
+        <input id="seek" type="range" min="0" max="1000" value="0">
+        <span id="duration">0:00</span>
+      </div>
+      <div class="player-footer-row">
+        <div class="volume">🔊 <input id="volume" type="range" min="0" max="1" step=".01" value=".8"></div>
+        <button type="button" class="restart-toggle" id="autoRestartToggle" aria-pressed="false" title="Automatically restart playlist when the last song finishes (reshuffles the list in Shuffle mode)">
+          <span class="dot"></span>
+          <span id="autoRestartLabel">Auto-restart: Off</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="library-head">
+        <h2 class="section-title" style="margin:0">Jackwavys playlist</h2>
+        <span class="count" id="count">0 songs</span>
+      </div>
+      <label class="drop" id="drop">
+        <strong>Drop your music files here</strong>
+        or click to browse your device
+        <input id="dropFiles" type="file" accept="audio/*" multiple>
+      </label>
+
+      <!-- Playback Mode Toggle -->
+      <div class="mode-bar">
+        <div class="segmented" role="group" aria-label="Playback order">
+          <button type="button" id="modeOrderBtn" title="Play strictly in the order listed below">In Order</button>
+          <button type="button" id="modeRandomBtn" title="Play all songs in a random order without repeating">Randomize</button>
+        </div>
+        <span class="count" id="queuePos">Queue: —</span>
+      </div>
+
+      <div class="actions">
+        <button class="small" id="playAll">▶ Play playlist</button>
+        <button class="small secondary" id="shuffleAll">🔀 Shuffle list</button>
+        <button class="small secondary" id="savePlaylistBtn" title="Save current songs and order to Saved playlists">💾 Save playlist</button>
+        <button class="small secondary" id="clearAll">Clear</button>
+      </div>
+      <div class="list" id="list"><div class="empty">Your songs will show up here.</div></div>
+      <div class="footer">Tip: On <strong>In Order</strong>, Shuffle reorders the list below. On <strong>Randomize</strong>, every song plays once in a hidden random session without changing your list order.</div>
+    </section>
+  </main>
+
+  <section class="card rules-section" aria-labelledby="rulesHeading">
+    <h2 class="section-title" id="rulesHeading">Rules</h2>
+    <div class="rules-grid">
+      <div class="rule-item">
+        <h3 class="rule-heading">1. Importing Music</h3>
+        <p class="rule-text">Click <strong>＋ Import music</strong> or drag and drop audio files (MP3, M4A, WAV, OGG, FLAC, AAC) into the drop box. You can select multiple files at once.</p>
+      </div>
+      <div class="rule-item">
+        <h3 class="rule-heading">2. In Order vs. Randomize</h3>
+        <p class="rule-text"><strong>In Order</strong> plays tracks top-to-bottom—drag rows or use <strong>▲ / ▼</strong> to arrange them, or click <strong>Shuffle list</strong> to mix the visible order. <strong>Randomize</strong> plays every song once in a hidden random session without changing your list order or repeating tracks until the session finishes.</p>
+      </div>
+      <div class="rule-item">
+        <h3 class="rule-heading">3. Auto-restart</h3>
+        <p class="rule-text">Toggle <strong>Auto-restart</strong> (or click 🔁) to loop when the last song ends. In <strong>In Order</strong> mode it restarts from track #1; in <strong>Randomize</strong> mode it starts a brand-new shuffled session.</p>
+      </div>
+      <div class="rule-item">
+        <h3 class="rule-heading">4. Saved Playlists &amp; Themes</h3>
+        <p class="rule-text">Click <strong>💾 Save playlist</strong>, enter a custom name, and store your songs and order in your browser. Open <strong>📚 Saved playlists</strong> anytime to load a saved playlist back in and play it, or open <strong>⚙️ Settings</strong> to switch themes (including <strong>Jackwavy</strong>).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jays Playlists Entry Card -->
+  <section class="card jays-cta" id="openJaysBtn" role="button" tabindex="0" aria-label="Open Jays playlists page">
+    <div>
+      <h2 class="jays-cta-title">🔥 Jays playlists</h2>
+      <p class="jays-cta-sub">Tap to view a dedicated page explaining each curated playlist and its peak music.</p>
+    </div>
+    <button type="button" class="small">Explore playlists →</button>
+  </section>
+  </div>
+
+  <!-- Jays Playlists Dedicated Page -->
+  <section class="jays-page" id="jaysPage" aria-labelledby="jaysPageTitle">
+    <div class="jays-header">
+      <div>
+        <h2 class="section-title" id="jaysPageTitle" style="margin:0;font-size:22px">🔥 Jays playlists</h2>
+        <div class="sub">Handpicked peak music — open any link below to listen or download and drop it into your player.</div>
+      </div>
+      <button type="button" class="secondary small" id="backFromJaysBtn">← Back to player</button>
+    </div>
+    <div class="jays-grid">
+      <article class="jays-card">
+        <div>
+          <span class="jays-card-badge">Playlist 1</span>
+          <h3 class="jays-card-title">Jay's playlist vol 1</h3>
+          <p class="jays-card-desc">First ever playlist made on December 13th 2025, planned to be the longest ever upcoming top 1 extreme demon for geometry dash. Gameplay is still in development however but that does not mean the playlist isn't a banger featuring the intimidating final boss SOULLESS 5!!!.</p>
+        </div>
+        <div class="jays-card-actions">
+          <a href="https://drive.google.com/file/d/1L5xGu-zAyuUPlELmvc11Ql1whHgHG-8d/view?usp=sharing" target="_blank" rel="noopener noreferrer">↗ Open on Google Drive</a>
+        </div>
+      </article>
+
+      <article class="jays-card">
+        <div>
+          <span class="jays-card-badge">Playlist 2</span>
+          <h3 class="jays-card-title">Jay's playlist vol 2</h3>
+          <p class="jays-card-desc">Sequel to the iconic Jay's playlist Made on December 28th 2025 just 15 days after part 1 came out. There is no geometry dash level planned for this one as this was made to be a collection of many geometry dash songs + some other bangers featuring the short but chaotic final boss HIGHSCORE!!!</p>
+        </div>
+        <div class="jays-card-actions">
+          <a href="https://drive.google.com/file/d/19eQXOQ8KqokEFpPryJAVcVyf6dTnc_Vc/view?usp=sharing" target="_blank" rel="noopener noreferrer">↗ Open on Google Drive</a>
+        </div>
+      </article>
+
+      <article class="jays-card">
+        <div>
+          <span class="jays-card-badge">Playlist 3</span>
+          <h3 class="jays-card-title">Jay's playlist vol 3</h3>
+          <p class="jays-card-desc">The longest playlist out of all 4, originally made to be the finale, it came out on March 7th 2026 quite a while after part 2. Standing at over 3 hours in length this playlist is NOT an easy one to conquer. Featuring it's slow paced and mind game filled final boss THE ANGEL!!!</p>
+        </div>
+        <div class="jays-card-actions">
+          <a href="https://drive.google.com/file/d/1xQeYxyBwzEeqamXAkx5pGFORLOrdtpbc/view?usp=sharing" target="_blank" rel="noopener noreferrer">↗ Open on Google Drive</a>
+        </div>
+      </article>
+
+      <article class="jays-card">
+        <div>
+          <span class="jays-card-badge">Playlist 4</span>
+          <h3 class="jays-card-title">Jay's playlist vol 4</h3>
+          <p class="jays-card-desc">What was supposed to be a prequel became part 4 due to the collection of bangers in store is just insane. It came out on September 7th 2026 months after part 3. Featuring a final boss meant to represent freedom and conquering NO BATIDÃO!!!</p>
+        </div>
+        <div class="jays-card-actions">
+          <a href="https://drive.google.com/file/d/1vq1kpknarfRglMAKsWhiMDmKaBCX2UV9/view?usp=sharing" target="_blank" rel="noopener noreferrer">↗ Open on Google Drive</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+<div class="bar">
+  <div class="barinfo">
+    <div class="barname" id="barTitle">Ready when you are</div>
+    <div class="barartist" id="barMeta">No track selected</div>
+  </div>
+  <div class="barcontrols">
+    <button class="secondary" id="barPrev">⏮</button>
+    <button id="barPlay">▶</button>
+    <button class="secondary" id="barNext">⏭</button>
+  </div>
+</div>
+
+<!-- Settings Modal -->
+<div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsHeading">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <h3 class="modal-title" id="settingsHeading">Settings</h3>
+        <div class="modal-sub">Customize your theme &amp; playback preferences</div>
+      </div>
+      <button type="button" class="secondary small" id="closeSettingsBtn" aria-label="Close settings">✕</button>
+    </div>
+
+    <div class="modal-section">
+      <div class="modal-label">Theme</div>
+      <div class="theme-grid" id="themeGrid"></div>
+    </div>
+
+    <div class="modal-section">
+      <div class="modal-label">Playback</div>
+      <div class="setting-row">
+        <div>
+          <div class="setting-row-title">Playback Mode</div>
+          <div class="setting-row-desc">In Order plays top-to-bottom; Randomize plays all songs once randomly</div>
+        </div>
+        <div class="segmented" role="group" aria-label="Settings playback mode">
+          <button type="button" id="setOrderBtn">In Order</button>
+          <button type="button" id="setRandomBtn">Randomize</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <div>
+          <div class="setting-row-title">Auto-restart</div>
+          <div class="setting-row-desc">Loop playlist (starts a new randomized session in Randomize mode)</div>
+        </div>
+        <button type="button" class="restart-toggle" id="setAutoRestartBtn" aria-pressed="false">
+          <span class="dot"></span>
+          <span id="setAutoRestartLabel">Off</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <button type="button" class="secondary small" id="resetSettingsBtn">Reset Settings</button>
+      <button type="button" class="small" id="doneSettingsBtn">Done</button>
+    </div>
+  </div>
+</div>
+
+<!-- Save Playlist Modal -->
+<div class="modal-backdrop" id="saveModal" role="dialog" aria-modal="true" aria-labelledby="saveHeading">
+  <div class="modal" style="max-width:440px">
+    <div class="modal-head">
+      <div>
+        <h3 class="modal-title" id="saveHeading">Save Playlist</h3>
+        <div class="modal-sub">Give your playlist a name to store its songs in Saved playlists</div>
+      </div>
+      <button type="button" class="secondary small" id="closeSaveBtn" aria-label="Close save dialog">✕</button>
+    </div>
+
+    <div class="modal-section">
+      <label class="modal-label" for="playlistNameInput" style="display:block">Playlist Name</label>
+      <input class="text-input" id="playlistNameInput" type="text" placeholder="e.g. Late Night Vibes" maxlength="80">
+      <div class="modal-sub" id="saveHint" style="margin-top:8px">Stores the actual audio files &amp; order in this browser so you can load them anytime.</div>
+    </div>
+
+    <div class="modal-footer">
+      <button type="button" class="secondary small" id="cancelSaveBtn">Cancel</button>
+      <button type="button" class="small" id="confirmSaveBtn">💾 Save playlist</button>
+    </div>
+  </div>
+</div>
+
+<!-- Saved Playlists Modal -->
+<div class="modal-backdrop" id="savedModal" role="dialog" aria-modal="true" aria-labelledby="savedHeading">
+  <div class="modal" style="max-width:520px">
+    <div class="modal-head">
+      <div>
+        <h3 class="modal-title" id="savedHeading">Saved playlists</h3>
+        <div class="modal-sub" id="savedModalSub">Click a playlist to load its songs back into the player</div>
+      </div>
+      <button type="button" class="secondary small" id="closeSavedBtn" aria-label="Close saved playlists">✕</button>
+    </div>
+
+    <div class="modal-section">
+      <div id="savedList" style="display:flex;flex-direction:column;gap:8px;max-height:50vh;overflow:auto;"></div>
+    </div>
+
+    <div class="modal-footer">
+      <span class="count" id="savedCount">0 saved</span>
+      <button type="button" class="small" id="doneSavedBtn">Done</button>
+    </div>
+  </div>
+</div>
+
+<!-- Account / Auth Modal -->
+<div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authHeading">
+  <div class="modal" style="max-width:440px">
+    <div class="modal-head">
+      <div>
+        <h3 class="modal-title" id="authHeading">Account</h3>
+        <div class="modal-sub" id="authSub">Create a username and password to save your playlists</div>
+      </div>
+      <button type="button" class="secondary small" id="closeAuthBtn" aria-label="Close account modal">✕</button>
+    </div>
+
+    <!-- Signed-out View -->
+    <div id="authSignedOutView">
+      <div class="modal-section">
+        <div class="segmented" style="width:100%;display:flex;margin-bottom:14px;" role="group" aria-label="Auth mode">
+          <button type="button" id="authTabLogin" class="active" style="flex:1">Log in</button>
+          <button type="button" id="authTabSignup" style="flex:1">Sign up</button>
+        </div>
+
+        <form id="usernameAuthForm" style="display:flex;flex-direction:column;gap:10px;">
+          <input class="text-input" id="authUsernameInput" type="text" placeholder="Username" required minlength="2" maxlength="32" autocomplete="username">
+          <input class="text-input" id="authPasswordInput" type="password" placeholder="Password (min 4 characters)" required minlength="4" autocomplete="current-password">
+          <div id="authErrorMsg" style="display:none;color:#ff6b81;font-size:12px;padding:8px 10px;border-radius:10px;background:rgba(255,107,129,0.12);border:1px solid rgba(255,107,129,0.35);"></div>
+          <button type="submit" class="small" id="usernameAuthSubmitBtn" style="padding:11px 14px;width:100%;">Log in</button>
+        </form>
+        <div class="modal-sub" style="margin-top:12px;text-align:center;">Accounts and saved playlists are stored right in your browser.</div>
+      </div>
+    </div>
+
+    <!-- Signed-in View -->
+    <div id="authSignedInView" style="display:none;">
+      <div class="modal-section">
+        <div class="setting-row" style="margin-bottom:12px;">
+          <div style="min-width:0;flex:1;">
+            <div class="setting-row-title" id="authUserName">Account</div>
+            <div class="setting-row-desc" id="authUserMeta">Signed in locally</div>
+          </div>
+          <span class="jays-card-badge" style="margin:0;">Active</span>
+        </div>
+        <div class="modal-sub" style="line-height:1.5;">
+          Any playlists you save while logged in are linked to this account in your browser's storage.
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="secondary small" id="signOutBtn">Log out</button>
+        <button type="button" class="small" id="doneAuthBtn">Done</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<audio id="audio" preload="metadata"></audio>
+
+<script>
+const $ = id => document.getElementById(id);
+const audio = $('audio');
+
+const THEMES = [
+  { id: 'midnight', name: 'Midnight', desc: 'Classic dark violet', bg: '#0b0b12', accent: '#a78bfa' },
+  { id: 'space', name: 'Space', desc: 'Deep cosmos & stars', bg: '#04060f', accent: '#38bdf8' },
+  { id: 'retro', name: 'Retro', desc: '80s synthwave neon', bg: '#12061e', accent: '#ff5ec4' },
+  { id: 'fire', name: 'Fire', desc: 'Ember & flame glow', bg: '#120906', accent: '#ff6b2b' },
+  { id: 'ocean', name: 'Ocean', desc: 'Deep sea cyan', bg: '#041117', accent: '#22d3ee' },
+  { id: 'forest', name: 'Forest', desc: 'Emerald night', bg: '#06120c', accent: '#34d399' },
+  { id: 'cyberpunk', name: 'Cyberpunk', desc: 'Neon yellow & noir', bg: '#0a0a0c', accent: '#facc15' },
+  { id: 'sunset', name: 'Sunset', desc: 'Warm dusk horizon', bg: '#170a14', accent: '#fb923c' },
+  { id: 'jackwavy', name: 'Jackwavy', desc: 'Neon Alley crimson', bg: '#050102', accent: '#ff1738' }
+];
+
+// Local Username/Password Account Storage
+const LOCAL_USERS_KEY = 'jw_local_users';
+const LOCAL_SESSION_KEY = 'jw_local_session';
+let currentUser = null;
+let authFormMode = 'login';
+
+function getLocalUsers() {
+  try { return JSON.parse(localStorage.getItem(LOCAL_USERS_KEY) || '{}'); } catch (e) { return {}; }
+}
+function saveLocalUsers(users) {
+  try { localStorage.setItem(LOCAL_USERS_KEY, JSON.stringify(users)); } catch (e) {}
+}
+function setLocalSession(user) {
+  currentUser = user;
+  try {
+    if (user) localStorage.setItem(LOCAL_SESSION_KEY, JSON.stringify(user));
+    else localStorage.removeItem(LOCAL_SESSION_KEY);
+  } catch (e) {}
+}
+function restoreLocalSession() {
+  try {
+    const raw = localStorage.getItem(LOCAL_SESSION_KEY);
+    if (raw) currentUser = JSON.parse(raw);
+  } catch (e) {}
+}
+restoreLocalSession();
+
+let songs = [];
+let randomQueue = [];
+let randomPlayedIds = new Set();
+let currentId = null;
+let objectUrls = new Map();
+let mode = 'order';
+let autoRestart = false;
+let currentTheme = 'midnight';
+let dragSrcIndex = null;
+
+// Load saved settings from localStorage
+try {
+  const savedTheme = localStorage.getItem('jw_theme');
+  if (savedTheme && THEMES.some(t => t.id === savedTheme)) currentTheme = savedTheme;
+  const savedMode = localStorage.getItem('jw_mode');
+  if (savedMode === 'order' || savedMode === 'random') mode = savedMode;
+  autoRestart = localStorage.getItem('jw_autoRestart') === 'true';
+} catch (e) {}
+
+const fmt = s => {
+  if (!Number.isFinite(s)) return '0:00';
+  return Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+};
+
+const current = () => songs.find(s => s.id === currentId);
+
+function applyTheme(themeId) {
+  currentTheme = THEMES.some(t => t.id === themeId) ? themeId : 'midnight';
+  document.documentElement.setAttribute('data-theme', currentTheme);
+  try { localStorage.setItem('jw_theme', currentTheme); } catch (e) {}
+  renderThemeGrid();
+}
+
+function renderThemeGrid() {
+  const grid = $('themeGrid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  THEMES.forEach(t => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'theme-card' + (t.id === currentTheme ? ' active' : '');
+    btn.innerHTML = `
+      <div class="theme-swatch" style="background:${t.bg};--swatch-accent:${t.accent}"></div>
+      <div>
+        <div class="theme-name">${t.name}</div>
+        <div class="theme-desc">${t.desc}</div>
+      </div>
+    `;
+    btn.onclick = () => applyTheme(t.id);
+    grid.appendChild(btn);
+  });
+}
+
+function shuffleArray(arr) {
+  const copy = arr.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function startNewRandomSession(excludeFirstId = null) {
+  randomPlayedIds.clear();
+  const ids = songs.map(s => s.id);
+  randomQueue = shuffleArray(ids);
+  if (excludeFirstId && randomQueue.length > 1 && randomQueue[0] === excludeFirstId) {
+    const swapIdx = 1 + Math.floor(Math.random() * (randomQueue.length - 1));
+    [randomQueue[0], randomQueue[swapIdx]] = [randomQueue[swapIdx], randomQueue[0]];
+  }
+}
+
+function setMode(newMode) {
+  mode = newMode;
+  try { localStorage.setItem('jw_mode', mode); } catch (e) {}
+  if (mode === 'random' && songs.length) {
+    startNewRandomSession(currentId);
+    if (currentId) {
+      randomPlayedIds.add(currentId);
+      randomQueue = randomQueue.filter(id => id !== currentId);
+    }
+  }
+  update();
+}
+
+function toggleAutoRestart() {
+  autoRestart = !autoRestart;
+  try { localStorage.setItem('jw_autoRestart', String(autoRestart)); } catch (e) {}
+  update();
+}
+
+function update() {
+  const s = current();
+  $('count').textContent = songs.length + ' song' + (songs.length === 1 ? '' : 's');
+  $('nowTitle').textContent = s ? s.name : 'Nothing playing yet';
+  $('nowMeta').textContent = s ? 'Local audio file' : 'Import some audio files to begin';
+  $('barTitle').textContent = s ? s.name : 'Ready when you are';
+  $('barMeta').textContent = s ? 'Playing from your library' : 'No track selected';
+  $('playBtn').textContent = audio.paused ? '▶' : 'Ⅱ';
+  $('barPlay').textContent = audio.paused ? '▶' : 'Ⅱ';
+  $('disc').classList.toggle('spinning', !audio.paused && !!s);
+
+  const modeLabel = mode === 'random' ? 'Randomize' : 'In Order';
+  $('statusPill').textContent = `${modeLabel} · Auto-restart ${autoRestart ? 'On' : 'Off'}`;
+
+  $('modeOrderBtn').classList.toggle('active', mode === 'order');
+  $('modeRandomBtn').classList.toggle('active', mode === 'random');
+  $('setOrderBtn').classList.toggle('active', mode === 'order');
+  $('setRandomBtn').classList.toggle('active', mode === 'random');
+
+  $('repeatBtn').classList.toggle('active', autoRestart);
+  $('autoRestartToggle').classList.toggle('on', autoRestart);
+  $('autoRestartToggle').setAttribute('aria-pressed', String(autoRestart));
+  $('autoRestartLabel').textContent = 'Auto-restart: ' + (autoRestart ? 'On' : 'Off');
+  $('setAutoRestartBtn').classList.toggle('on', autoRestart);
+  $('setAutoRestartBtn').setAttribute('aria-pressed', String(autoRestart));
+  $('setAutoRestartLabel').textContent = autoRestart ? 'On' : 'Off';
+
+  $('shuffleBtn').disabled = mode !== 'order';
+  $('shuffleBtn').classList.toggle('active', mode === 'order' && songs.length > 1);
+  $('shuffleAll').textContent = mode === 'order' ? '🔀 Shuffle list' : '🎲 New Random Session';
+
+  if (mode === 'random') {
+    $('queuePos').textContent = songs.length
+      ? `Random session: ${randomPlayedIds.size} / ${songs.length} played`
+      : 'Queue: —';
+  } else {
+    const idx = s ? songs.findIndex(x => x.id === s.id) : -1;
+    $('queuePos').textContent = idx >= 0 ? `Queue: ${idx + 1} / ${songs.length}` : 'Queue: —';
+  }
+
+  const list = $('list');
+  list.innerHTML = '';
+  if (!songs.length) {
+    list.innerHTML = '<div class="empty">Your songs will show up here.</div>';
+    return;
+  }
+
+  songs.forEach((song, i) => {
+    const row = document.createElement('div');
+    const isPlayed = mode === 'random' && randomPlayedIds.has(song.id) && song.id !== currentId;
+    row.className = 'song' + (song.id === currentId ? ' current' : '') + (isPlayed ? ' played' : '');
+    row.draggable = true;
+
+    row.addEventListener('dragstart', () => {
+      dragSrcIndex = i;
+      row.classList.add('dragging');
+    });
+    row.addEventListener('dragend', () => {
+      row.classList.remove('dragging');
+      document.querySelectorAll('.song.drag-over').forEach(el => el.classList.remove('drag-over'));
+    });
+    row.addEventListener('dragover', e => {
+      e.preventDefault();
+      if (dragSrcIndex !== i) row.classList.add('drag-over');
+    });
+    row.addEventListener('dragleave', () => row.classList.remove('drag-over'));
+    row.addEventListener('drop', e => {
+      e.preventDefault();
+      row.classList.remove('drag-over');
+      if (dragSrcIndex === null || dragSrcIndex === i) return;
+      const [moved] = songs.splice(dragSrcIndex, 1);
+      songs.splice(i, 0, moved);
+      dragSrcIndex = null;
+      update();
+    });
+
+    const handle = document.createElement('span');
+    handle.className = 'drag-handle';
+    handle.textContent = '⠿';
+    handle.title = 'Drag to reorder';
+
+    const n = document.createElement('div');
+    n.className = 'songnum';
+    n.textContent = i + 1;
+
+    const info = document.createElement('div');
+    info.className = 'songinfo';
+    const name = document.createElement('div');
+    name.className = 'songname';
+    name.textContent = song.name;
+    const size = document.createElement('div');
+    size.className = 'songsize';
+    size.textContent = (song.file.size / 1048576).toFixed(1) + ' MB';
+    info.append(name, size);
+
+    const actions = document.createElement('div');
+    actions.className = 'song-actions';
+
+    const up = document.createElement('button');
+    up.className = 'secondary order-btn';
+    up.textContent = '▲';
+    up.title = 'Move up';
+    up.disabled = i === 0;
+    up.onclick = () => {
+      if (i > 0) {
+        [songs[i - 1], songs[i]] = [songs[i], songs[i - 1]];
+        update();
+      }
+    };
+
+    const down = document.createElement('button');
+    down.className = 'secondary order-btn';
+    down.textContent = '▼';
+    down.title = 'Move down';
+    down.disabled = i === songs.length - 1;
+    down.onclick = () => {
+      if (i < songs.length - 1) {
+        [songs[i], songs[i + 1]] = [songs[i + 1], songs[i]];
+        update();
+      }
+    };
+
+    const play = document.createElement('button');
+    play.className = 'secondary';
+    play.textContent = 'Play';
+    play.onclick = () => playSong(song.id);
+
+    const remove = document.createElement('button');
+    remove.className = 'secondary';
+    remove.textContent = '✕';
+    remove.title = 'Remove song';
+    remove.onclick = () => removeSong(song.id);
+
+    actions.append(up, down, play, remove);
+    row.append(handle, n, info, actions);
+    list.append(row);
+  });
+}
+
+function addFiles(files) {
+  let added = 0;
+  for (const file of files) {
+    if (!file.type.startsWith('audio/') && !/\.(mp3|m4a|wav|ogg|flac|aac|opus)$/i.test(file.name)) continue;
+    const id = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now() + Math.random()));
+    songs.push({ id, name: file.name.replace(/\.[^.]+$/, ''), file });
+    objectUrls.set(id, URL.createObjectURL(file));
+    if (mode === 'random') {
+      const insertAt = Math.floor(Math.random() * (randomQueue.length + 1));
+      randomQueue.splice(insertAt, 0, id);
+    }
+    added++;
+  }
+  if (added) update();
+}
+
+// Saved Playlists (IndexedDB storage)
+let savedPlaylistName = '';
+const DB_NAME = 'jackwavys_playlists_db';
+const DB_STORE = 'playlists';
+
+function openPlaylistDB() {
+  return new Promise((resolve, reject) => {
+    const req = indexedDB.open(DB_NAME, 1);
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains(DB_STORE)) {
+        db.createObjectStore(DB_STORE, { keyPath: 'id' });
+      }
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function getAllSavedPlaylists() {
+  try {
+    const db = await openPlaylistDB();
+    return await new Promise((resolve, reject) => {
+      const tx = db.transaction(DB_STORE, 'readonly');
+      const req = tx.objectStore(DB_STORE).getAll();
+      req.onsuccess = () => {
+        const all = (req.result || []).sort((a, b) => (b.savedAt || '').localeCompare(a.savedAt || ''));
+        if (currentUser) {
+          resolve(all.filter(p => !p.ownerId || p.ownerId === currentUser.uid));
+        } else {
+          resolve(all);
+        }
+      };
+      req.onerror = () => reject(req.error);
+    });
+  } catch (e) {
+    return [];
+  }
+}
+
+async function savePlaylistToStore(customName) {
+  if (!songs.length) return;
+  const playlistName = (customName || '').trim() || 'Jackwavys playlist';
+  savedPlaylistName = playlistName;
+  const id = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now() + Math.random()));
+  const tracks = songs.map(s => ({
+    name: s.name,
+    fileName: s.file.name,
+    type: s.file.type || 'audio/mpeg',
+    blob: s.file
+  }));
+  const record = {
+    id,
+    name: playlistName,
+    ownerId: currentUser ? currentUser.uid : null,
+    savedAt: new Date().toISOString(),
+    tracks
+  };
+  const dbLocal = await openPlaylistDB();
+  await new Promise((resolve, reject) => {
+    const tx = dbLocal.transaction(DB_STORE, 'readwrite');
+    tx.objectStore(DB_STORE).put(record);
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+  });
+  await renderSavedPlaylists();
+}
+
+async function deleteSavedPlaylist(id) {
+  const dbLocal = await openPlaylistDB();
+  await new Promise((resolve, reject) => {
+    const tx = dbLocal.transaction(DB_STORE, 'readwrite');
+    tx.objectStore(DB_STORE).delete(id);
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+  });
+  await renderSavedPlaylists();
+}
+
+function loadSavedPlaylist(pl) {
+  if (!pl || !Array.isArray(pl.tracks)) return;
+  audio.pause();
+  audio.removeAttribute('src');
+  for (const u of objectUrls.values()) URL.revokeObjectURL(u);
+  objectUrls.clear();
+  songs = [];
+  randomQueue = [];
+  randomPlayedIds.clear();
+  currentId = null;
+
+  for (const t of pl.tracks) {
+    const id = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now() + Math.random()));
+    const file = new File([t.blob], t.fileName || (t.name + '.mp3'), { type: t.type || 'audio/mpeg' });
+    songs.push({ id, name: t.name, file });
+    objectUrls.set(id, URL.createObjectURL(file));
+  }
+  savedPlaylistName = pl.name;
+  if (mode === 'random') {
+    startNewRandomSession();
+  }
+  closeSavedModal();
+  update();
+  if (songs.length) {
+    if (mode === 'random') {
+      playSong(randomQueue.shift());
+    } else {
+      playSong(songs[0].id);
+    }
+  }
+}
+
+async function renderSavedPlaylists() {
+  const container = $('savedList');
+  const countEl = $('savedCount');
+  const subEl = $('savedModalSub');
+  if (!container) return;
+  const localList = await getAllSavedPlaylists();
+  if (subEl) {
+    subEl.textContent = currentUser
+      ? `Signed in as ${currentUser.username} · Click a playlist to play`
+      : 'Click a playlist to load its songs back into the player';
+  }
+  if (countEl) countEl.textContent = localList.length + ' saved';
+  container.innerHTML = '';
+  if (!localList.length) {
+    container.innerHTML = '<div class="empty">No saved playlists yet.<br>Import some songs and click <strong>Save playlist</strong>!</div>';
+    return;
+  }
+  localList.forEach(pl => {
+    const row = document.createElement('div');
+    row.className = 'setting-row';
+    row.style.marginBottom = '0';
+    row.style.cursor = 'pointer';
+    row.onclick = () => loadSavedPlaylist(pl);
+
+    const info = document.createElement('div');
+    info.style.minWidth = '0';
+    info.style.flex = '1';
+    const title = document.createElement('div');
+    title.className = 'setting-row-title';
+    title.textContent = pl.name;
+    const desc = document.createElement('div');
+    desc.className = 'setting-row-desc';
+    const dateStr = pl.savedAt ? new Date(pl.savedAt).toLocaleDateString() : '';
+    desc.textContent = `${pl.tracks.length} song${pl.tracks.length === 1 ? '' : 's'}${dateStr ? ' · Saved ' + dateStr : ''}`;
+    info.append(title, desc);
+
+    const btns = document.createElement('div');
+    btns.style.display = 'flex';
+    btns.style.gap = '6px';
+    btns.style.flexShrink = '0';
+
+    const loadBtn = document.createElement('button');
+    loadBtn.type = 'button';
+    loadBtn.className = 'small';
+    loadBtn.textContent = 'Play';
+    loadBtn.onclick = e => { e.stopPropagation(); loadSavedPlaylist(pl); };
+
+    const delBtn = document.createElement('button');
+    delBtn.type = 'button';
+    delBtn.className = 'small secondary';
+    delBtn.textContent = '✕';
+    delBtn.title = 'Delete saved playlist';
+    delBtn.onclick = e => { e.stopPropagation(); deleteSavedPlaylist(pl.id); };
+
+    btns.append(loadBtn, delBtn);
+    row.append(info, btns);
+    container.appendChild(row);
+  });
+}
+
+function openSaveModal() {
+  if (!songs.length) return;
+  $('playlistNameInput').value = savedPlaylistName || 'Jackwavys playlist';
+  $('saveModal').classList.add('open');
+  setTimeout(() => {
+    $('playlistNameInput').focus();
+    $('playlistNameInput').select();
+  }, 50);
+}
+
+function closeSaveModal() {
+  $('saveModal').classList.remove('open');
+}
+
+function openSavedModal() {
+  renderSavedPlaylists();
+  $('savedModal').classList.add('open');
+}
+
+function closeSavedModal() {
+  $('savedModal').classList.remove('open');
+}
+
+// Account / Auth Modal Controls (Username + Password)
+function setAuthFormMode(nextMode) {
+  authFormMode = nextMode;
+  $('authTabLogin').classList.toggle('active', nextMode === 'login');
+  $('authTabSignup').classList.toggle('active', nextMode === 'signup');
+  $('usernameAuthSubmitBtn').textContent = nextMode === 'login' ? 'Log in' : 'Create Account';
+  $('authPasswordInput').setAttribute('autocomplete', nextMode === 'login' ? 'current-password' : 'new-password');
+  $('authErrorMsg').style.display = 'none';
+}
+
+function showAuthError(msg) {
+  const el = $('authErrorMsg');
+  el.textContent = msg;
+  el.style.display = 'block';
+}
+
+function updateAuthUI() {
+  const isSignedIn = !!currentUser;
+  $('authBtn').textContent = isSignedIn ? '👤 ' + currentUser.username : '👤 Log in';
+  $('authSignedOutView').style.display = isSignedIn ? 'none' : 'block';
+  $('authSignedInView').style.display = isSignedIn ? 'block' : 'none';
+  if (isSignedIn) {
+    $('authUserName').textContent = currentUser.username;
+    $('authUserMeta').textContent = 'Logged in · Playlists saved to this account';
+  }
+}
+
+function openAuthModal() {
+  $('authErrorMsg').style.display = 'none';
+  updateAuthUI();
+  $('authModal').classList.add('open');
+  if (!currentUser) {
+    setTimeout(() => $('authUsernameInput').focus(), 50);
+  }
+}
+
+function closeAuthModal() {
+  $('authModal').classList.remove('open');
+}
+
+$('authBtn').onclick = openAuthModal;
+$('closeAuthBtn').onclick = closeAuthModal;
+$('doneAuthBtn').onclick = closeAuthModal;
+$('authModal').addEventListener('click', e => {
+  if (e.target === $('authModal')) closeAuthModal();
+});
+$('authTabLogin').onclick = () => setAuthFormMode('login');
+$('authTabSignup').onclick = () => setAuthFormMode('signup');
+
+$('usernameAuthForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const rawUsername = $('authUsernameInput').value.trim();
+  const key = rawUsername.toLowerCase();
+  const password = $('authPasswordInput').value;
+  $('authErrorMsg').style.display = 'none';
+
+  if (rawUsername.length < 2) {
+    showAuthError('Username must be at least 2 characters.');
+    return;
+  }
+  if (password.length < 4) {
+    showAuthError('Password must be at least 4 characters.');
+    return;
+  }
+
+  const users = getLocalUsers();
+  if (authFormMode === 'signup') {
+    if (users[key]) {
+      showAuthError('That username is already taken. Try logging in.');
+      return;
+    }
+    users[key] = {
+      uid: 'user-' + Date.now(),
+      username: rawUsername,
+      password
+    };
+    saveLocalUsers(users);
+    setLocalSession({ uid: users[key].uid, username: rawUsername });
+  } else {
+    const existing = users[key];
+    if (!existing || existing.password !== password) {
+      showAuthError('Invalid username or password.');
+      return;
+    }
+    setLocalSession({ uid: existing.uid, username: existing.username });
+  }
+
+  $('usernameAuthForm').reset();
+  updateAuthUI();
+  renderSavedPlaylists();
+  closeAuthModal();
+});
+
+$('signOutBtn').onclick = () => {
+  setLocalSession(null);
+  updateAuthUI();
+  renderSavedPlaylists();
+};
+
+// Jays Playlists Page Navigation
+function openJaysPage() {
+  $('mainView').classList.add('hidden');
+  $('jaysPage').classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function closeJaysPage() {
+  $('jaysPage').classList.remove('active');
+  $('mainView').classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+$('openJaysBtn').onclick = openJaysPage;
+$('openJaysBtn').addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    openJaysPage();
+  }
+});
+$('backFromJaysBtn').onclick = closeJaysPage;
+
+// Settings Modal Controls
+function openSettings() {
+  renderThemeGrid();
+  $('settingsModal').classList.add('open');
+}
+function closeSettings() {
+  $('settingsModal').classList.remove('open');
+}
+
+$('savedPlaylistsBtn').onclick = openSavedModal;
+$('closeSavedBtn').onclick = closeSavedModal;
+$('doneSavedBtn').onclick = closeSavedModal;
+$('savedModal').addEventListener('click', e => {
+  if (e.target === $('savedModal')) closeSavedModal();
+});
+
+$('settingsBtn').onclick = openSettings;
+$('closeSettingsBtn').onclick = closeSettings;
+$('doneSettingsBtn').onclick = closeSettings;
+$('settingsModal').addEventListener('click', e => {
+  if (e.target === $('settingsModal')) closeSettings();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if ($('settingsModal').classList.contains('open')) closeSettings();
+    if ($('saveModal').classList.contains('open')) closeSaveModal();
+    if ($('savedModal').classList.contains('open')) closeSavedModal();
+    if ($('authModal').classList.contains('open')) closeAuthModal();
+  }
+});
+
+$('closeSaveBtn').onclick = closeSaveModal;
+$('cancelSaveBtn').onclick = closeSaveModal;
+$('saveModal').addEventListener('click', e => {
+  if (e.target === $('saveModal')) closeSaveModal();
+});
+$('confirmSaveBtn').onclick = async () => {
+  const name = $('playlistNameInput').value;
+  closeSaveModal();
+  await savePlaylistToStore(name);
+};
+$('playlistNameInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') $('confirmSaveBtn').click();
+});
+
+$('resetSettingsBtn').onclick = () => {
+  applyTheme('midnight');
+  mode = 'order';
+  autoRestart = false;
+  try {
+    localStorage.removeItem('jw_theme');
+    localStorage.removeItem('jw_mode');
+    localStorage.removeItem('jw_autoRestart');
+  } catch (e) {}
+  update();
+};
+
+// Wire up UI events
+$('files').onchange = e => { addFiles(e.target.files); e.target.value = ''; };
+$('dropFiles').onchange = e => { addFiles(e.target.files); e.target.value = ''; };
+$('savePlaylistBtn').onclick = openSaveModal;
+
+$('drop').addEventListener('dragover', e => { e.preventDefault(); $('drop').classList.add('drag'); });
+$('drop').addEventListener('dragleave', () => $('drop').classList.remove('drag'));
+$('drop').addEventListener('drop', e => {
+  e.preventDefault();
+  $('drop').classList.remove('drag');
+  addFiles(e.dataTransfer.files);
+});
+
+function playSong(id) {
+  const s = songs.find(x => x.id === id);
+  if (!s) return;
+  currentId = id;
+  if (mode === 'random') {
+    randomPlayedIds.add(id);
+    randomQueue = randomQueue.filter(x => x !== id);
+  }
+  audio.src = objectUrls.get(id);
+  audio.play().catch(() => {});
+  update();
+}
+
+function next() {
+  if (!songs.length) return;
+  if (mode === 'random') {
+    if (randomQueue.length === 0) {
+      if (!autoRestart) {
+        audio.pause();
+        update();
+        return;
+      }
+      startNewRandomSession(currentId);
+    }
+    const nextId = randomQueue.shift();
+    playSong(nextId);
+  } else {
+    const idx = songs.findIndex(s => s.id === currentId);
+    if (idx === -1) {
+      playSong(songs[0].id);
+    } else if (idx >= songs.length - 1) {
+      if (!autoRestart) {
+        audio.pause();
+        update();
+        return;
+      }
+      playSong(songs[0].id);
+    } else {
+      playSong(songs[idx + 1].id);
+    }
+  }
+}
+
+function previous() {
+  if (!songs.length) return;
+  if (audio.currentTime > 3) {
+    audio.currentTime = 0;
+    return;
+  }
+  const idx = songs.findIndex(s => s.id === currentId);
+  const prevIdx = idx > 0 ? idx - 1 : 0;
+  playSong(songs[prevIdx].id);
+}
+
+function removeSong(id) {
+  const was = id === currentId;
+  const idx = songs.findIndex(s => s.id === id);
+  if (idx === -1) return;
+  songs.splice(idx, 1);
+  URL.revokeObjectURL(objectUrls.get(id));
+  objectUrls.delete(id);
+  randomQueue = randomQueue.filter(x => x !== id);
+  randomPlayedIds.delete(id);
+  if (was) {
+    audio.pause();
+    audio.removeAttribute('src');
+    currentId = null;
+    if (songs.length) {
+      if (mode === 'random') {
+        if (!randomQueue.length) startNewRandomSession();
+        playSong(randomQueue.shift());
+      } else {
+        playSong(songs[Math.min(idx, songs.length - 1)].id);
+      }
+    }
+  }
+  update();
+}
+
+$('playBtn').onclick = $('barPlay').onclick = () => {
+  if (!current() && songs.length) {
+    if (mode === 'random') {
+      if (!randomQueue.length) startNewRandomSession();
+      playSong(randomQueue.shift());
+    } else {
+      playSong(songs[0].id);
+    }
+    return;
+  }
+  if (audio.paused) audio.play().catch(() => {});
+  else audio.pause();
+  update();
+};
+
+$('nextBtn').onclick = $('barNext').onclick = next;
+$('prevBtn').onclick = $('barPrev').onclick = previous;
+
+$('modeOrderBtn').onclick = $('setOrderBtn').onclick = () => setMode('order');
+$('modeRandomBtn').onclick = $('setRandomBtn').onclick = () => setMode('random');
+
+$('repeatBtn').onclick = toggleAutoRestart;
+$('autoRestartToggle').onclick = toggleAutoRestart;
+$('setAutoRestartBtn').onclick = toggleAutoRestart;
+
+$('shuffleBtn').onclick = () => {
+  if (mode !== 'order' || songs.length < 2) return;
+  songs = shuffleArray(songs);
+  update();
+};
+
+$('shuffleAll').onclick = () => {
+  if (!songs.length) return;
+  if (mode === 'order') {
+    songs = shuffleArray(songs);
+    playSong(songs[0].id);
+  } else {
+    startNewRandomSession(currentId);
+    playSong(randomQueue.shift());
+  }
+};
+
+$('playAll').onclick = () => {
+  if (!songs.length) return;
+  if (mode === 'random') {
+    startNewRandomSession();
+    playSong(randomQueue.shift());
+  } else {
+    playSong(songs[0].id);
+  }
+};
+
+$('clearAll').onclick = () => {
+  audio.pause();
+  audio.removeAttribute('src');
+  for (const u of objectUrls.values()) URL.revokeObjectURL(u);
+  objectUrls.clear();
+  songs = [];
+  randomQueue = [];
+  randomPlayedIds.clear();
+  currentId = null;
+  update();
+};
+
+audio.onplay = update;
+audio.onpause = update;
+audio.onended = next;
+audio.ontimeupdate = () => {
+  if (audio.duration) {
+    $('seek').value = (audio.currentTime / audio.duration) * 1000;
+    $('elapsed').textContent = fmt(audio.currentTime);
+    $('duration').textContent = fmt(audio.duration);
+  }
+};
+$('seek').oninput = e => {
+  if (audio.duration) audio.currentTime = (e.target.value / 1000) * audio.duration;
+};
+$('volume').oninput = e => audio.volume = Number(e.target.value);
+audio.volume = 0.8;
+
+window.addEventListener('beforeunload', () => {
+  for (const u of objectUrls.values()) URL.revokeObjectURL(u);
+});
+
+updateAuthUI();
+applyTheme(currentTheme);
+update();
+</script>
+</body>
+</html>
